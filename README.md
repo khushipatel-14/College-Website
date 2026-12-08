@@ -1,1 +1,2 @@
-# College-Home page
+# College Home page
+# College about page
